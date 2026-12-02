@@ -6,7 +6,7 @@ A complete full-stack web app for planning projects and tracking tasks: JWT auth
 
 ## Live demo
 
-https://teamflow.onrender.com (free hosting — first load may take ~30-60s while it wakes up)
+https://teamflow-rn81.onrender.com (free hosting — first load may take ~30-60s while it wakes up)
 
 Demo account: `demo@teamflow.app` / `demo1234` — or register your own.
 
